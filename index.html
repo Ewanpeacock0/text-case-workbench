@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text Case Workbench</title>
+<style>
+body{font-family:Arial;background:#f0f9ff;padding:25px}
+main{max-width:550px;margin:auto;background:white;padding:25px;border-radius:12px}
+textarea,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+textarea{height:140px}
+button{background:#0369a1;color:white;border:0;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>Text Case Workbench</h1>
+<textarea id="source" placeholder="Enter your text here"></textarea>
+<button id="upper">UPPERCASE</button>
+<button id="lower">lowercase</button>
+<button id="title">Title Case</button>
+<button id="sentence">Sentence case</button>
+<textarea id="output" placeholder="Converted text"></textarea>
+<button id="copy">Copy Result</button>
+<p id="message"></p>
+</main>
+<script>
+const source=document.getElementById("source");
+const output=document.getElementById("output");
+const message=document.getElementById("message");
+
+document.getElementById("upper").onclick=()=>{
+output.value=source.value.toUpperCase();
+};
+document.getElementById("lower").onclick=()=>{
+output.value=source.value.toLowerCase();
+};
+document.getElementById("title").onclick=()=>{
+output.value=source.value.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+};
+document.getElementById("sentence").onclick=()=>{
+output.value=source.value.toLowerCase().replace(/(^\s*\w|[.!?]\s*\w)/g,c=>c.toUpperCase());
+};
+document.getElementById("copy").onclick=async()=>{
+try{
+await navigator.clipboard.writeText(output.value);
+message.textContent="Text copied successfully.";
+}catch(e){
+message.textContent="Clipboard unavailable.";
+}
+};
+</script>
+</main>
+</body>
+</html>
