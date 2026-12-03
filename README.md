@@ -10,3 +10,5 @@ A simple tool for changing text formats.
 
 ## Purpose
 To make text formatting easier.
+## Usage
+Enter your text and select the case format you want to apply.
