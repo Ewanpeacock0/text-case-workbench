@@ -12,3 +12,5 @@ A simple tool for changing text formats.
 To make text formatting easier.
 ## Usage
 Enter your text and select the case format you want to apply.
+## Example
+Convert "hello world" into "HELLO WORLD".
