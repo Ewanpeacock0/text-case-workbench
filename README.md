@@ -14,3 +14,5 @@ To make text formatting easier.
 Enter your text and select the case format you want to apply.
 ## Example
 Convert "hello world" into "HELLO WORLD".
+## Project Goals
+Simplify everyday text case formatting.
