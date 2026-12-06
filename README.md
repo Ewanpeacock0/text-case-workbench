@@ -16,3 +16,6 @@ Enter your text and select the case format you want to apply.
 Convert "hello world" into "HELLO WORLD".
 ## Project Goals
 Simplify everyday text case formatting.
+## Key Benefits
+- Multiple text formats
+- Faster text editing
