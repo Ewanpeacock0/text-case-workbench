@@ -19,3 +19,5 @@ Simplify everyday text case formatting.
 ## Key Benefits
 - Multiple text formats
 - Faster text editing
+## Future Improvements
+- Support additional text formatting styles.
