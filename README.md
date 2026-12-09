@@ -21,3 +21,5 @@ Simplify everyday text case formatting.
 - Faster text editing
 ## Future Improvements
 - Support additional text formatting styles.
+## Usage Tips
+Review capitalization before using converted text.
