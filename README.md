@@ -23,3 +23,5 @@ Simplify everyday text case formatting.
 - Support additional text formatting styles.
 ## Usage Tips
 Review capitalization before using converted text.
+## Testing Checklist
+- [ ] Check uppercase and lowercase conversion results.
